@@ -1,0 +1,301 @@
+{
+  "eye_match_cut_trend": {
+    "name": "Eye-to-Eye Match-Cut Trend (Viral Anime Eye Trend)",
+    "aliases": [
+      "eye trend",
+      "eye edit",
+      "eyes trend",
+      "eye match cut",
+      "eye transition",
+      "aankh trend"
+    ],
+    "framing": "tight_eye_crop_locked_center",
+    "eye_lock_anchor": [
+      0.5,
+      0.46
+    ],
+    "eye_zoom_range": [
+      1.55,
+      1.95
+    ],
+    "cut_cadence_sec": [
+      0.22,
+      0.42
+    ],
+    "pre_drop_hold_sec": 1.15,
+    "transitions": [
+      "ae_velocity_whip_zoom",
+      "ae_iris_diamond_flash",
+      "ae_beat_impact_echo"
+    ],
+    "vfx": [
+      "selective_eye_catchlight_glow",
+      "micro_zoom_pulse_on_beat",
+      "subtle_rgb_split_on_drop"
+    ],
+    "color_look": "midnight_moonlit_indigo",
+    "audio_rule": "tight beat-locked eye swaps with crisp whoosh/tick SFX on every eye cut + bass boom on climax eye reveal",
+    "description": "Locks every character's eyes onto the exact same horizontal & vertical screen coordinates across rapid beat-synced cuts so eyes seamlessly morph from one character/emotion to the next."
+  },
+  "velocity_twixtor_drop": {
+    "name": "AE / Alight Motion Velocity-Drop & Twixtor Slow-Mo",
+    "aliases": [
+      "velocity",
+      "velocity drop",
+      "twixtor",
+      "ae edit",
+      "alight motion",
+      "amz"
+    ],
+    "framing": "1:1_smoked_glass_or_full_bleed",
+    "cut_cadence_sec": [
+      0.25,
+      0.55
+    ],
+    "speed_ramp": [
+      0.35,
+      2.2
+    ],
+    "transitions": [
+      "ae_velocity_whip_zoom",
+      "ae_swish_pan_trail",
+      "ae_3d_camera_orbit",
+      "ae_optics_hyperwarp"
+    ],
+    "vfx": [
+      "cubic_bezier_graph_whip",
+      "motion_tile",
+      "180deg_shutter_blur",
+      "sapphire_flash"
+    ],
+    "color_look": "sakuga_teal_crimson_impact",
+    "audio_rule": "SFX + bass-drop boom lead; subtle -26dB Shorts / -19dB Long clip foley bed",
+    "description": "Optical-flow Twixtor slow-mo snapping into rapid beat-synced velocity cuts with 3D whips and bass-drop flashes."
+  },
+  "flow_seamless_match_cut": {
+    "name": "Seamless Motion-Flow & Direction Match-Cut Trend",
+    "aliases": [
+      "flow edit",
+      "smooth flow",
+      "match cut",
+      "whip pan flow",
+      "seamless transitions"
+    ],
+    "framing": "full_bleed_cinema",
+    "cut_cadence_sec": [
+      0.85,
+      1.85
+    ],
+    "transitions": [
+      "ae_swish_pan_trail",
+      "luma_fade",
+      "ae_light_leak",
+      "ae_anamorphic_flare"
+    ],
+    "vfx": [
+      "direction_matched_camera_pan",
+      "optical_promist_bloom",
+      "silky_60fps_glide"
+    ],
+    "color_look": "epic_teal_orange_imax",
+    "audio_rule": "song leads cleanly with silky whoosh transitions and subtle -22dB clip ambient bed",
+    "description": "Matches camera direction and character motion vector across consecutive clips for hypnotic zero-jar flow."
+  },
+  "phonk_aggressive_aura": {
+    "name": "Phonk / Dark-Aura / B&W Impact-Frame Trend",
+    "aliases": [
+      "phonk",
+      "dark aura",
+      "impact frame",
+      "sigma edit",
+      "aggressive edit",
+      "villain edit"
+    ],
+    "framing": "low_angle_power_crop",
+    "cut_cadence_sec": [
+      0.18,
+      0.38
+    ],
+    "transitions": [
+      "ae_s_shake_impact_flash",
+      "ae_glitch_rgb_slice",
+      "ae_shatter_glass_prism"
+    ],
+    "vfx": [
+      "2frame_bw_impact_flash",
+      "heavy_bass_shake",
+      "crimson_cyan_rim_glow"
+    ],
+    "color_look": "sakuga_teal_crimson_impact",
+    "audio_rule": "heavy bass SFX + cowbell/drop hits synced to B&W impact frames",
+    "description": "High-adrenaline aggressive edit with 1-2 frame B&W inverted sakuga impact flashes and bass-synced shakes."
+  },
+  "text_behind_character_3d": {
+    "name": "3D Depth Typography-Behind-Character Trend",
+    "aliases": [
+      "text behind",
+      "3d text",
+      "rotoscope text",
+      "behind character",
+      "depth text"
+    ],
+    "framing": "mid_closeup_depth_sandwich",
+    "cut_cadence_sec": [
+      1.1,
+      2.4
+    ],
+    "transitions": [
+      "ae_velocity_whip_zoom",
+      "ae_light_leak",
+      "luma_fade"
+    ],
+    "vfx": [
+      "foreground_character_mask",
+      "giant_midplane_kinetic_text",
+      "directional_rim_light"
+    ],
+    "color_look": "shinkai_golden_sunset",
+    "audio_rule": "lyric-word synchronized 3D text pop behind character silhouette",
+    "description": "Rotoscoped foreground subject cleanly overlaps giant beat-synced 3D typography living inside the scene."
+  },
+  "manga_panel_split_trend": {
+    "name": "Manga-to-Anime Panel Shatter Reveal Trend",
+    "aliases": [
+      "manga trend",
+      "manga edit",
+      "manga to anime",
+      "comic panel",
+      "halftone reveal"
+    ],
+    "framing": "full_bleed_to_manga_flash",
+    "cut_cadence_sec": [
+      0.35,
+      1.4
+    ],
+    "transitions": [
+      "ae_shatter_glass_shards",
+      "ae_velocity_flash_zoom",
+      "ae_iris_diamond_flash"
+    ],
+    "vfx": [
+      "bw_halftone_manga_flash_0.35s",
+      "color_burst_reveal_on_drop"
+    ],
+    "color_look": "sakuga_teal_crimson_impact",
+    "audio_rule": "paper-tear / glass-shatter SFX right as monochrome manga panel explodes into 4K color",
+    "description": "Flashes a crisp B&W manga-ink frame right before the beat drop, then shatters into vibrant 4K animated motion."
+  },
+  "silhouette_glow_reveal": {
+    "name": "Dark Silhouette to Glowing Awakening Reveal Trend",
+    "aliases": [
+      "silhouette",
+      "glow reveal",
+      "awakening trend",
+      "dark to light",
+      "glow up reveal"
+    ],
+    "framing": "backlit_hero_center",
+    "cut_cadence_sec": [
+      0.5,
+      1.8
+    ],
+    "transitions": [
+      "ae_anamorphic_flare",
+      "ae_light_leak",
+      "ae_velocity_whip_zoom"
+    ],
+    "vfx": [
+      "high_contrast_silhouette_build",
+      "explosive_rim_glow_drop",
+      "eye_flare"
+    ],
+    "color_look": "midnight_moonlit_indigo",
+    "audio_rule": "low-pass filter build during dark silhouette -> full-spectrum drop swell on glowing reveal",
+    "description": "Builds tension in backlit silhouette before snapping into a radiant 4K rim-lit reveal on the drop."
+  },
+  "sad_dialogue_rain_cinema": {
+    "name": "Emotional Dialogue / Rain / Slowed+Reverb Cinema Trend",
+    "aliases": [
+      "sad edit",
+      "dialogue edit",
+      "rain edit",
+      "emotional monologue",
+      "slowed reverb"
+    ],
+    "framing": "1:1_smoked_glass_or_16:9_cinema",
+    "cut_cadence_sec": [
+      2.2,
+      5.5
+    ],
+    "transitions": [
+      "luma_fade",
+      "cinema_cross_dissolve",
+      "ae_light_leak"
+    ],
+    "vfx": [
+      "black_promist_halation",
+      "jl_cut_audio_bridge",
+      "pure_white_lower_captions"
+    ],
+    "color_look": "emotional_pastel_velvet",
+    "audio_rule": "0dB crystal-clear official dialogue lead + -6.5dB vocal-band sidechain ducked BGM",
+    "description": "Chronological story-driven emotional dialogue edit with silky cross-dissolves, J/L cuts, and serene Kodak grading."
+  },
+  "character_evolution_timeline": {
+    "name": "Character Evolution / Past-vs-Present Glow-Up Trend",
+    "aliases": [
+      "evolution",
+      "glow up",
+      "past vs present",
+      "then vs now",
+      "kid to adult",
+      "transformation"
+    ],
+    "framing": "matched_pose_progression",
+    "cut_cadence_sec": [
+      0.4,
+      1.6
+    ],
+    "transitions": [
+      "ae_match_cut_iris_portal",
+      "ae_velocity_whip_zoom",
+      "ae_light_leak"
+    ],
+    "vfx": [
+      "warm_nostalgic_past_grade",
+      "razor_4k_present_grade_flip"
+    ],
+    "color_look": "epic_teal_orange_imax",
+    "audio_rule": "soft nostalgic verse for past clips -> explosive drop shift into awakened present clips",
+    "description": "Contrasts soft nostalgic past moments against razor-sharp awakened present shots locked to the beat drop."
+  },
+  "aesthetic_shinkai_montage": {
+    "name": "Dreamy Twilight / Cloud / Sky Aesthetic Montage",
+    "aliases": [
+      "aesthetic",
+      "shinkai",
+      "twilight",
+      "dreamy",
+      "sunset aesthetic",
+      "cozy anime"
+    ],
+    "framing": "full_bleed_panoramic",
+    "cut_cadence_sec": [
+      1.6,
+      3.2
+    ],
+    "transitions": [
+      "luma_fade",
+      "ae_light_leak",
+      "ae_anamorphic_flare"
+    ],
+    "vfx": [
+      "shinkai_golden_sunset_grade",
+      "floating_bokeh_sparks",
+      "liquid_glow_lyrics"
+    ],
+    "color_look": "shinkai_golden_sunset",
+    "audio_rule": "song leads at 0dB with -22dB gentle wind/rain/ambient clip sound underneath",
+    "description": "Serene, visually poetic sunset & sky aesthetic montage with dreamy halation and liquid-glow lyrics."
+  }
+}

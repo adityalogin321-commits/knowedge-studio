@@ -1,0 +1,260 @@
+{
+  "cycles_completed": 1,
+  "last_learned_at": "2026-12-30T13:12:43.465560+00:00",
+  "last_sources": [
+    "AniList (16)"
+  ],
+  "trending_anime": [
+    {
+      "title": "ONE PIECE",
+      "genre": "Action",
+      "score": 86,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Black Clover Season 2",
+      "genre": "Action",
+      "score": 88,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Even the Student Council Has Its Holes!",
+      "genre": "Comedy",
+      "score": 78,
+      "arc": "Comedy Peak Climax"
+    },
+    {
+      "title": "Overgeared",
+      "genre": "Action",
+      "score": 80,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Blue Box Season 2",
+      "genre": "Romance",
+      "score": 83,
+      "arc": "Romance Peak Climax"
+    },
+    {
+      "title": "Black Clover",
+      "genre": "Action",
+      "score": 79,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "The Ramparts of Ice Season 2",
+      "genre": "Comedy",
+      "score": 86,
+      "arc": "Comedy Peak Climax"
+    },
+    {
+      "title": "The Laid-Off Cheat-Granting Mage Enjoys a Second Lease on Life",
+      "genre": "Adventure",
+      "score": 74,
+      "arc": "Adventure Peak Climax"
+    },
+    {
+      "title": "The Apothecary Diaries Season 3",
+      "genre": "Drama",
+      "score": 84,
+      "arc": "Drama Peak Climax"
+    },
+    {
+      "title": "Reborn as a Space Mercenary: I Woke Up Piloting the Strongest Starship!",
+      "genre": "Action",
+      "score": 69,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Firefly Wedding",
+      "genre": "Drama",
+      "score": 77,
+      "arc": "Drama Peak Climax"
+    },
+    {
+      "title": "Full Clearing Another World under a Goddess with Zero Believers",
+      "genre": "Adventure",
+      "score": 66,
+      "arc": "Adventure Peak Climax"
+    },
+    {
+      "title": "The Exiled Heavy Knight Knows How to Game the System",
+      "genre": "Action",
+      "score": 69,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Spirit Circle",
+      "genre": "Action",
+      "score": 76,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Bleach",
+      "genre": "Action",
+      "score": 79,
+      "arc": "Action Peak Climax"
+    },
+    {
+      "title": "Fool Night",
+      "genre": "Drama",
+      "score": 82,
+      "arc": "Drama Peak Climax"
+    },
+    {
+      "title": "Solo Leveling",
+      "genre": "Action",
+      "score": 88,
+      "arc": "Arise Shadow Monarch"
+    },
+    {
+      "title": "Frieren: Beyond Journey's End",
+      "genre": "Emotional",
+      "score": 91,
+      "arc": "Memories of Himmel"
+    },
+    {
+      "title": "Jujutsu Kaisen",
+      "genre": "Action",
+      "score": 87,
+      "arc": "Shibuya Incident"
+    },
+    {
+      "title": "Suzume",
+      "genre": "Emotional",
+      "score": 85,
+      "arc": "Ever-After Doorway"
+    },
+    {
+      "title": "Demon Slayer",
+      "genre": "Action",
+      "score": 86,
+      "arc": "Infinity Castle"
+    },
+    {
+      "title": "Attack on Titan",
+      "genre": "Drama",
+      "score": 90,
+      "arc": "Freedom & The Rumbling"
+    },
+    {
+      "title": "Dandadan",
+      "genre": "Action",
+      "score": 86,
+      "arc": "Turbo Granny Awakening"
+    },
+    {
+      "title": "Your Name",
+      "genre": "Emotional",
+      "score": 89,
+      "arc": "Katawaredoki Twilight"
+    },
+    {
+      "title": "Vinland Saga",
+      "genre": "Dialogue",
+      "score": 88,
+      "arc": "I Have No Enemies"
+    },
+    {
+      "title": "Chainsaw Man",
+      "genre": "Action",
+      "score": 85,
+      "arc": "Reze & Darkness Devil"
+    },
+    {
+      "title": "Violet Evergarden",
+      "genre": "Emotional",
+      "score": 89,
+      "arc": "Letters Across Time"
+    },
+    {
+      "title": "Blue Lock",
+      "genre": "Action",
+      "score": 84,
+      "arc": "Egoist Flow State"
+    }
+  ],
+  "trending_songs": [
+    {
+      "title": "Royalty",
+      "artist": "Egzod & Maestro Chives (NCS)",
+      "mood": "epic",
+      "bpm": 110
+    },
+    {
+      "title": "Skyfall",
+      "artist": "Adele (Cinema Edit)",
+      "mood": "dramatic",
+      "bpm": 76
+    },
+    {
+      "title": "Another Love",
+      "artist": "Tom Odell",
+      "mood": "emotional",
+      "bpm": 123
+    },
+    {
+      "title": "Memory Reboot",
+      "artist": "VØJ & Narvent",
+      "mood": "nostalgic",
+      "bpm": 100
+    },
+    {
+      "title": "Churake",
+      "artist": "Vilen",
+      "mood": "intense",
+      "bpm": 128
+    },
+    {
+      "title": "Sparkle",
+      "artist": "RADWIMPS",
+      "mood": "emotional",
+      "bpm": 116
+    },
+    {
+      "title": "Interstellar Main Theme",
+      "artist": "Hans Zimmer",
+      "mood": "dialogue",
+      "bpm": 88
+    },
+    {
+      "title": "Mortals",
+      "artist": "Warriyo (NCS)",
+      "mood": "action",
+      "bpm": 128
+    },
+    {
+      "title": "Past Lives",
+      "artist": "sapientdream",
+      "mood": "emotional",
+      "bpm": 110
+    },
+    {
+      "title": "Metamorphosis",
+      "artist": "INTERWORLD",
+      "mood": "velocity",
+      "bpm": 135
+    },
+    {
+      "title": "After Dark",
+      "artist": "Mr.Kitty",
+      "mood": "midnight",
+      "bpm": 140
+    },
+    {
+      "title": "Suzume",
+      "artist": "RADWIMPS feat. Toaka",
+      "mood": "emotional",
+      "bpm": 96
+    }
+  ],
+  "seen_hashes": [
+    "a4876e4fa5",
+    "0c31754e9f",
+    "f704cae47e",
+    "ea5c7c82d3",
+    "6b4d450c08",
+    "604fffd378"
+  ],
+  "unique_ideas_generated": 6
+}
